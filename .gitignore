@@ -1,0 +1,14 @@
+# Deny by default: recordings, logs, questionnaires and results must never be staged.
+*
+!*/
+!/README.md
+!/LICENSE
+!/CITATION.cff
+!/.gitignore
+!/.github/workflows/*.yml
+!/config/participants_template.tsv
+!/docs/*.md
+!/*.m
+!/preprocessing/*.m
+!/analysis/*.m
+!/tests/*.m
