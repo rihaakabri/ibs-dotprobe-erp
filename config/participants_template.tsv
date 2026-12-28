@@ -1,0 +1,4 @@
+participant_id	group	include	exclusion_reason	bdi
+0101	IBS	1		21
+0102	HA	1		14
+0103	HC	0	fewer than 15 usable neutral trials	5

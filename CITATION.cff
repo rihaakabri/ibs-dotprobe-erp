@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use it."
+title: "dotprobe-erp: preprocessing and analysis of ERPs in an emotional dot-probe task"
+type: software
+authors:
+  - family-names: Akbari
+    given-names: Reyhaneh
+version: "0.1.0"
+license: MIT
